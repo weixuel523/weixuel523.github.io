@@ -9,6 +9,12 @@ sidebar: false
 
 # 2026
 
+**[TC]** Xueliang Wei, Xu Jiang, Mengya Lei, Zhiwei Ye, Bing Wu, Wei Tong, and Dan Feng. <u>"Rethinking Security Metadata Management for Tiered Memory"</u>. IEEE Transactions on Computers, 2026. (Early Access)
+[[Paper]](https://ieeexplore.ieee.org/abstract/document/11811602)
+
+**[JCS]** Yifei Qu, Xu Jiang, Yuan Xia, Bing Wu, Xueliang Wei, Wei Tong. <u>"Research on Access-Associated Security Metadata Prefetching Strategy"</u>. Journal of Cyber Security, 2026. (In Chinese) 
+[[Paper]](https://xuebao.iie.ac.cn/xxaqxb/ch/reader/view_abstract.aspx?flag=2&file_no=202605240000002&journal_id=xxaqxb)
+
 **[JSA]** Heng Zhou, Bing Wu, Jinpeng Liu, Huan Cheng, Taoming Lei, Zezheng Li, Dan Feng, Wei Tong, and Xueliang Wei. <u>"ColRefresh: A variation-robust read disturbance mitigation framework in RRAM-based computing-in-memory architectures"</u>. Journal of Systems Architecture, 2026. 
 [[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S1383762126002456)
 
